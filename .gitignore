@@ -1,0 +1,21 @@
+# Auto-generated local CSVs (synthetic PII lives here - never commit)
+data/*
+!data/.gitkeep
+
+# Exported weight-only JSON payloads
+artifacts/*
+!artifacts/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
