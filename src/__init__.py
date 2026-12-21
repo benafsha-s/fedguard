@@ -1,3 +1,3 @@
-"""FedGuard: Decentralized Federated Financial Risk Control Engine."""
+"""FedGuard v2: vertical federated learning + PSI for financial risk control."""
 
-__version__ = "1.0.0"
+__version__ = "2.0.0"
